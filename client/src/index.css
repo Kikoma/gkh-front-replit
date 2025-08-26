@@ -194,3 +194,25 @@
 .border-quasar-info {
   border-color: hsl(var(--quasar-info));
 }
+
+@layer components {
+  .container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Обеспечиваем видимость header и sidebar */
+  header {
+    min-height: 64px;
+    display: flex;
+  }
+
+  .sidebar {
+    min-width: 256px;
+    background: white;
+    border-right: 1px solid hsl(var(--border));
+  }
+
+  [data-theme="dark"] .sidebar {
+    background: hsl(var(--card));
+  }
+}

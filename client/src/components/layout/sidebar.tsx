@@ -120,7 +120,7 @@ export function Sidebar() {
   };
 
   return (
-    <div className="w-64 h-full bg-card border-r border-border p-4 space-y-2">
+    <div className="sidebar w-64 h-full bg-card border-r border-border p-4 space-y-2">
       <div className="space-y-1">
         {menuItems.map(item => renderMenuItem(item))}
       </div>
