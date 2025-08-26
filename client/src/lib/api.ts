@@ -1,7 +1,7 @@
 import axios from 'axios';
 import { AuthResponse, User, LoginInput, RegisterInput } from '@shared/schema';
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'https://abws.ru/api/v1';
+const API_BASE_URL = import.meta.env.VITE_API_URL || '/api';
 
 export const api = axios.create({
   baseURL: API_BASE_URL,

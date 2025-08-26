@@ -3,24 +3,44 @@ import { queryClient } from "./lib/queryClient";
 import { QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
-import { Header } from "@/components/layout/header";
 import { ProtectedRoute } from "@/components/layout/protected-route";
+import { MainLayout } from "@/components/layout/main-layout";
 import LoginPage from "@/pages/login";
 import RegisterPage from "@/pages/register";
 import ProfilePage from "@/pages/profile";
+import DashboardPage from "@/pages/dashboard";
+import HousesPage from "@/pages/houses";
 import NotFound from "@/pages/not-found";
+import { useAuthStore } from "@/lib/auth-store";
 
 function Router() {
+  const { isAuthenticated } = useAuthStore();
+
   return (
     <div className="min-h-screen">
-      <Header />
       <Switch>
-        <Route path="/" component={LoginPage} />
+        <Route path="/" component={isAuthenticated ? DashboardPage : LoginPage} />
         <Route path="/login" component={LoginPage} />
         <Route path="/register" component={RegisterPage} />
+        <Route path="/dashboard">
+          <ProtectedRoute>
+            <MainLayout>
+              <DashboardPage />
+            </MainLayout>
+          </ProtectedRoute>
+        </Route>
+        <Route path="/directories/houses">
+          <ProtectedRoute>
+            <MainLayout>
+              <HousesPage />
+            </MainLayout>
+          </ProtectedRoute>
+        </Route>
         <Route path="/profile">
           <ProtectedRoute>
-            <ProfilePage />
+            <MainLayout>
+              <ProfilePage />
+            </MainLayout>
           </ProtectedRoute>
         </Route>
         <Route component={NotFound} />

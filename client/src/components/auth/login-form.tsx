@@ -38,7 +38,7 @@ export function LoginForm() {
         title: 'Успешно!',
         description: 'Вы успешно вошли в систему.',
       });
-      setLocation('/profile');
+      setLocation('/dashboard');
     },
     onError: (error: any) => {
       const message = error.response?.data?.message || 'Ошибка входа в систему';
