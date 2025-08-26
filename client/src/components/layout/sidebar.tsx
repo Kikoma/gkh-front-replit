@@ -78,7 +78,7 @@ export function Sidebar() {
             variant="ghost"
             className={cn(
               "w-full justify-start text-left font-normal text-gray-700 dark:text-gray-300",
-              "hover:bg-quasar-primary hover:bg-opacity-10 hover:text-quasar-primary",
+              "hover:bg-quasar-primary hover:text-white",
               level > 0 && "ml-4 text-sm"
             )}
             onClick={() => toggleExpanded(item.id)}
@@ -98,8 +98,8 @@ export function Sidebar() {
               variant="ghost"
               className={cn(
                 "w-full justify-start text-left font-normal text-gray-700 dark:text-gray-300",
-                "hover:bg-quasar-primary hover:bg-opacity-10 hover:text-quasar-primary",
-                isActive && "bg-quasar-primary bg-opacity-15 text-quasar-primary font-medium",
+                "hover:bg-quasar-primary hover:text-white",
+                isActive && "bg-quasar-primary text-white font-medium",
                 level > 0 && "ml-4 text-sm"
               )}
               data-testid={`menu-${item.id}`}
