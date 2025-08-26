@@ -19,7 +19,7 @@ export function Header() {
   };
 
   return (
-    <header className="bg-quasar-primary text-white shadow-material-2 sticky top-0 z-50">
+    <header className="bg-quasar-primary text-white shadow-material-2 sticky top-0 z-50" style={{textShadow: '0 1px 2px rgba(0,0,0,0.3)'}}>
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16">
           <div className="flex items-center space-x-4">

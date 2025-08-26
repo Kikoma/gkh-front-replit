@@ -22,7 +22,7 @@
   --border: hsl(201.4286 30.4348% 90.9804%);
   --input: hsl(200 23.0769% 97.4510%);
   --ring: hsl(210.5 83.3% 42.7%);
-  --quasar-primary: hsl(210.5 83.3% 42.7%);
+  --quasar-primary: hsl(210.5 83.3% 32.7%);
   --quasar-secondary: hsl(174.4 70.4% 37.8%);
   --quasar-accent: hsl(291.3 69.2% 42.4%);
   --quasar-positive: hsl(141.6 84.2% 47.3%);
@@ -74,7 +74,7 @@
   --border: hsl(210 5.2632% 14.9020%);
   --input: hsl(207.6923 27.6596% 18.4314%);
   --ring: hsl(210.5 83.3% 52.5%);
-  --quasar-primary: hsl(210.5 83.3% 52.5%);
+  --quasar-primary: hsl(210.5 83.3% 42.5%);
   --quasar-secondary: hsl(174.4 70.4% 47.8%);
   --quasar-accent: hsl(291.3 69.2% 52.4%);
   --quasar-positive: hsl(141.6 84.2% 57.3%);
