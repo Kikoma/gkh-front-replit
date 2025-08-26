@@ -19,12 +19,12 @@ export function Header() {
   };
 
   return (
-    <header className="bg-quasar-primary text-white shadow-material-2 sticky top-0 z-50">
+    <header className="bg-white dark:bg-gray-900 border-b border-gray-200 dark:border-gray-700 shadow-sm sticky top-0 z-50">
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16">
           <div className="flex items-center space-x-4">
-            <User className="w-6 h-6" />
-            <h1 className="text-xl font-medium">Auth App</h1>
+            <User className="w-6 h-6 text-quasar-primary" />
+            <h1 className="text-xl font-medium text-gray-800 dark:text-gray-200">Auth App</h1>
           </div>
           
           {!isAuthenticated ? (
@@ -32,7 +32,7 @@ export function Header() {
               <Link href="/login">
                 <Button
                   variant="ghost"
-                  className="text-white hover:bg-white hover:bg-opacity-10"
+                  className="text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 hover:text-quasar-primary"
                   data-testid="nav-login"
                 >
                   Вход
@@ -41,7 +41,7 @@ export function Header() {
               <Link href="/register">
                 <Button
                   variant="ghost"
-                  className="text-white hover:bg-white hover:bg-opacity-10"
+                  className="text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 hover:text-quasar-primary"
                   data-testid="nav-register"
                 >
                   Регистрация
@@ -53,7 +53,7 @@ export function Header() {
               <Link href="/profile">
                 <Button
                   variant="ghost"
-                  className="text-white hover:bg-white hover:bg-opacity-10"
+                  className="text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 hover:text-quasar-primary"
                   data-testid="nav-profile"
                 >
                   Профиль
@@ -64,7 +64,7 @@ export function Header() {
                 <DropdownMenuTrigger asChild>
                   <Button
                     variant="ghost"
-                    className="relative h-8 w-8 rounded-full hover:bg-white hover:bg-opacity-10"
+                    className="relative h-8 w-8 rounded-full hover:bg-gray-100 dark:hover:bg-gray-800"
                     data-testid="user-menu"
                   >
                     <Avatar className="h-8 w-8">
